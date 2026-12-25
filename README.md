@@ -24,3 +24,7 @@
 ### Get in touch
 
 Feel free to open an [Issue](https://github.com/vecora/vecora/issues) to talk about agent tooling, technical writing, or anything in between. Stars are always welcome.
+
+---
+
+Profile layout inspired by [@ggbdpq](https://github.com/ggbdpq).
